@@ -50,9 +50,9 @@ for(var i =0;i<urls.length*3;i++){
 }
 
 var newestEntryUrls = [
-    'https://udgrmwokl.cc',
-    'https://vdwseuks.cc',
-    'https://layeikcu.cc'
+    'https://mthvwjkqa.cc',
+    'https://mthvwjkqa.cc',
+    'https://mthvwjkqa.cc'
 ];
 
 // var newestUrls = [
