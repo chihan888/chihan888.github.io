@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".unpzugwh.cc");   
-        urls.push(".fiqtvzui.cc");  
-        urls.push(".ttprfsjjp.cc");    
+        urls.push(".duwoqlhy.cc");   
+        urls.push(".unpzugwh.cc");  
+        urls.push(".fiqtvzui.cc");    
     
 
 var newestUrls = [];
@@ -50,7 +50,7 @@ for(var i =0;i<urls.length*3;i++){
 }
 
 var newestEntryUrls = [
-    'https://mthvwjkqa.cc',
+    'https://yelmswitj.cc',
     'https://mthvwjkqa.cc',
     'https://mthvwjkqa.cc'
 ];
