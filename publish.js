@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".ojbwrjune.cc");   
-        urls.push(".giazknamhwb.cc");  
-        urls.push(".spcrmujzete.cc");    
+        urls.push(".kjpclumn.cc");   
+        urls.push(".ojbwrjune.cc");  
+        urls.push(".giazknamhwb.cc");    
     
 
 var newestUrls = [];
@@ -50,9 +50,9 @@ for(var i =0;i<urls.length*3;i++){
 }
 
 var newestEntryUrls = [
+    'https://mxxuroly.cc',
     'https://pucxyhibvf.cc',
-    'https://yelmswitj.cc',
-    'https://mthvwjkqa.cc'
+    'https://yelmswitj.cc'
 ];
 
 // var newestUrls = [
